@@ -9,6 +9,7 @@ _accessEntry = {
             "crossplane.io/composition-resource-name" = "accessEntry"
         }
         name = "configuration-aws-eks-karpenter-qlqgf"
+        namespace = "default"
     }
     status = {
         atProvider = {
@@ -25,6 +26,7 @@ _queue = {
             "crossplane.io/composition-resource-name" = "sqsQueue"
         }
         name = "configuration-aws-eks-karpenter-95njg"
+        namespace = "default"
     }
     status = {
         atProvider = {
@@ -41,6 +43,7 @@ _role = {
             "crossplane.io/composition-resource-name" = "instanceNodeRole"
         }
         name = "configuration-aws-eks-karpenter-2985f"
+        namespace = "default"
     }
     status = {
         atProvider = {
@@ -56,6 +59,7 @@ _instanceProfile = {
             "crossplane.io/composition-resource-name" = "instanceProfile"
         }
         name = "configuration-aws-eks-karpenter-jtb87"
+        namespace = "default"
     }
     status = {
         atProvider = {

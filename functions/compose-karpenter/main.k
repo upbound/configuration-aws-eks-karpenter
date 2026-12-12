@@ -7,7 +7,14 @@ import models.io.upbound.awsm.cloudwatchevents.v1beta1 as cloudwatcheventsv1beta
 import models.io.upbound.awsm.sqs.v1beta1 as sqsv1beta1
 import models.io.crossplane.kubernetesm.v1alpha1 as kubernetesv1alpha1
 
-oxr = platformv1alpha1.Karpenter {**option("params").oxr}
+_oxrRaw = option("params").oxr
+
+# spec.crossplane is Crossplane-owned machinery this function never reads, and the
+# renderer writes resourceRefs[].namespace, which the XRD-derived model omits.
+oxr = platformv1alpha1.Karpenter {
+    **_oxrRaw
+    spec = {k: v for k, v in _oxrRaw.spec if k != "crossplane"}
+}
 # observed composed resources
 _ocds = option("params").ocds
 # desired composite resource

@@ -13,6 +13,10 @@ observedResources_for_test_1 = [
 observedResources_for_test_2 = observedResources_for_test_1 + [ 
     platformawsv1alpha1.PodIdentity {
         **resources._xPodIdentity
+        metadata: {
+            name = "configuration-aws-eks-karpenter-5vxwq"
+            namespace = "default"
+        }
         status: {
             conditions: conditions._readyConditions
             podIdentity : {
