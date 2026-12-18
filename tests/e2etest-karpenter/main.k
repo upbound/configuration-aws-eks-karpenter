@@ -7,7 +7,7 @@ _items = [
         metadata.name: "e2e-test-karpenter"
         spec= {
             crossplane.autoUpgrade.channel: "None"
-            crossplane.version = "2.0.2-up.5"
+            crossplane.version = "2.5.0-up.1"
             defaultConditions: ["Ready"]
             manifests: [
                 platformawsv1alpha1.Karpenter{
